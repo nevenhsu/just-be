@@ -11,6 +11,7 @@
 - `WORKS.md`：用手法做出的單篇作品與製作規格。
 - `AGENTS.md`：協作規範、實驗期規則、【第一性原理拆解】與【剃刀審計】。
 - `HIGGSFIELD.md`：模型分工與省點規則。
+- `PITFALLS.md`：避坑紀錄（生圖、影片踩過的坑與修法）。生成後檢查時對照。
 - `WORKFLOW.md`：故事開發到動畫製作的流程（要做動畫時才用）。
 - `scripts/style-*.txt`、`scripts/style-prompt.txt`：畫風文字的唯一來源。
 - `experiments/LOG.md`：每次實驗一行。
@@ -22,6 +23,7 @@
 scripts/gen-image.sh <輸出路徑.jpg> <landscape|square|portrait|sheet> "<英文畫面描述>" [參考圖 ...]
 ```
 
+- 改圖用 `edit`：`scripts/gen-image.sh <輸出.jpg> edit "<要改什麼，其他不變>" <底圖> [設定稿 ...]`。細節微調預設 `seedream_5_5`；從零生圖預設 `gpt_image_2_6`（見 `PITFALLS.md` 第 5 節）。
 - 預設 `2k`＋`medium`（約 1 點）；試構圖用 `HF_QUALITY=low`。換畫風用 `HF_STYLE_FILE=scripts/style-xxx.txt`。
 - 參考圖放畫面裡出場角色的設定稿；需要時加風格參考圖（如 `ref/style-clay.jpg`）。不放無關角色。
 - 並行執行沒問題（腳本靠 job id 找圖）；多張圖用 Bash 背景執行並行處理。

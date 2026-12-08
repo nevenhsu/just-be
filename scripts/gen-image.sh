@@ -1,26 +1,30 @@
 #!/usr/bin/env bash
-# 用 Higgsfield CLI 生圖（預設 gpt_image_2_6），輸出網頁用 JPG。
+# 用 Higgsfield CLI 生圖（預設 gpt_image_2_6）或細節微調（edit，預設 seedream_5_5），輸出網頁用 JPG。
 #
 # 用法：
-#   scripts/gen-image.sh <輸出路徑.jpg> <landscape|square|portrait|sheet> "<畫面描述>" [參考圖 ...]
+#   scripts/gen-image.sh <輸出路徑.jpg> <landscape|square|portrait|sheet|edit> "<畫面描述>" [參考圖 ...]
 #   scripts/gen-image.sh images/cast-xxx.jpg sheet "A shy hedgehog puppet ..." ref/characters/girl-sheet.jpg
+#   scripts/gen-image.sh works/x/p1-v2.jpg edit "Keep everything the same; only ..." works/x/p1.jpg ref/characters/girl-sheet.jpg
 #
 # sheet：角色設定稿構圖（三視圖＋表情＋道具），描述只需寫角色外表與性格。
+# edit：改圖。第一張參考圖是要改的底圖，比例跟底圖走，不加風格文字；描述寫要改什麼、其他不變。
 # 參考圖：畫面裡出場角色的設定稿，需要時加風格參考圖（如 ref/style-clay.jpg）。
 # 畫面描述用英文效果較好。scripts/style-prompt.txt 的共用畫風會自動加在前面。
 # 環境變數：HF_STYLE_FILE（預設 scripts/style-prompt.txt，實驗時可換別的風格文字檔）、
-#           HF_IMAGE_MODEL（預設 gpt_image_2_6）、HF_RESOLUTION（預設 2k）、
-#           HF_QUALITY（預設 medium；草稿可用 low）、IMAGE_MAX_PX（預設 1600）
+#           HF_IMAGE_MODEL（生圖預設 gpt_image_2_6；edit 預設 seedream_5_5）、HF_RESOLUTION（預設 2k）、
+#           HF_QUALITY（預設 medium；草稿可用 low；只對 gpt_image 有效）、IMAGE_MAX_PX（預設 1600）
 set -euo pipefail
 
 if [ $# -lt 3 ]; then
-  sed -n '2,14p' "$0" >&2
+  sed -n '2,16p' "$0" >&2
   exit 1
 fi
 
 OUT="$1"; ASPECT="$2"; DESC="$3"; shift 3
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-MODEL="${HF_IMAGE_MODEL:-gpt_image_2_6}"
+DEFAULT_MODEL=gpt_image_2_6
+[ "$ASPECT" = edit ] && DEFAULT_MODEL=seedream_5_5
+MODEL="${HF_IMAGE_MODEL:-$DEFAULT_MODEL}"
 RES="${HF_RESOLUTION:-2k}"
 QUALITY="${HF_QUALITY:-medium}"
 MAX_PX="${IMAGE_MAX_PX:-1600}"
@@ -31,7 +35,8 @@ case "$ASPECT" in
   square)    RATIO="1:1" ;;
   portrait)  RATIO="2:3" ;;
   sheet)     RATIO="16:9" ;;
-  *) echo "aspect 必須是 landscape / square / portrait / sheet" >&2; exit 1 ;;
+  edit)      RATIO="auto"; [ $# -ge 1 ] || { echo "edit 要給底圖" >&2; exit 1; } ;;
+  *) echo "aspect 必須是 landscape / square / portrait / sheet / edit" >&2; exit 1 ;;
 esac
 
 COMPOSITION=""
@@ -46,10 +51,18 @@ for r in "$@"; do
   REFS+=(--image "$r")
 done
 
-PROMPT="$(cat "$STYLE_FILE")
+if [ "$ASPECT" = edit ]; then
+  PROMPT="Edit the first reference image. ${DESC}"
+else
+  PROMPT="$(cat "$STYLE_FILE")
 ${COMPOSITION}
 
 Subject: ${DESC}"
+fi
+
+# 只有 gpt_image 系列吃 --quality；Seedream 等模型送了會失敗
+EXTRA=()
+case "$MODEL" in gpt_image*) EXTRA=(--quality "$QUALITY") ;; *) QUALITY="-" ;; esac
 
 # 從 JSON 裡找第一個指定 key 的值（回傳可能是物件或陣列）
 json_get() { python3 -I -c '
@@ -71,8 +84,8 @@ mkdir -p "$(dirname "$ROOT/$OUT")"
 echo "→ Higgsfield 生圖中（$MODEL $RES $QUALITY）：$OUT" >&2
 
 JOB="$(higgsfield generate create "$MODEL" --json \
-  --prompt "$PROMPT" --aspect_ratio "$RATIO" --resolution "$RES" --quality "$QUALITY" \
-  ${REFS[@]+"${REFS[@]}"} | json_get id)"
+  --prompt "$PROMPT" --aspect_ratio "$RATIO" --resolution "$RES" \
+  ${EXTRA[@]+"${EXTRA[@]}"} ${REFS[@]+"${REFS[@]}"} | json_get id)"
 [ -n "$JOB" ] || { echo "建立工作失敗" >&2; exit 1; }
 
 RESULT="$(higgsfield generate wait "$JOB" --json --quiet)"

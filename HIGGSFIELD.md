@@ -20,8 +20,8 @@
 ### 已定案參考圖庫（`ref/`）
 - **參考圖原則**：生圖時上傳**該畫面出現角色的設定稿**＋需要時的**風格參考圖**（`--image`），不上傳無關角色的設定稿。
 - **已定案人類主角**：
-  - 小男生：`ref/characters/boy-reference.jpg`、`ref/characters/boy-sheet.jpg`
-  - 小女生：`ref/characters/girl-reference.jpg`、`ref/characters/girl-sheet.jpg`
+  - 小男生：`ref/characters/boy-sheet.jpg`
+  - 小女生：`ref/characters/girl-sheet.jpg`
 
 ---
 
@@ -34,9 +34,9 @@
    ↓
 2. 定風格（用 gpt_image_2_6＋第 1 節文字關鍵字定下主視覺與角色初稿）
    ↓
-3. 出角色設定稿（同一個模型＋初稿參考圖產出三視圖，作為後續唯一基準）
+3. 出角色設定稿（初稿參考圖產出三視圖，作為後續唯一基準）
    ↓
-4. 畫分鏡與空景（草圖先試構圖 → 同一個模型＋文字關鍵字＋出場角色的設定稿出關鍵幀；純空景只用文字關鍵字）
+4. 畫分鏡與空景（草圖先試構圖 → 文字關鍵字＋出場角色的設定稿出關鍵幀；純空景只用文字關鍵字；局部修正用 edit 模式改圖）
    ↓
 5. 測動態（seedance_2_5 草稿模式 --draft true 測運鏡與節奏）
    ↓
@@ -49,12 +49,11 @@
 
 ## 3. 點數保護鐵則（Credit-Efficiency Rules）
 
-1. **靜態圖全程留在 `gpt_image_2_6`，不混用其他圖像模型**：混用會造成畫風與角色跑掉。靜態圖一律用 `scripts/gen-image.sh`（已改成呼叫 Higgsfield `gpt_image_2_6`），腳本會自動把風格檔（預設 `scripts/style-prompt.txt`，可用 `HF_STYLE_FILE` 換）的文字加在 prompt 前面。`gpt_image_2_6` 本身單價很低（見第 5 節），不需要為了省點數改用 Codex。
-2. **角色設定稿必須用「定風格的同一個模型」**：不要在定案後換成其他畫風或線條系統的模型重畫設定稿，以免角色在後續分鏡中對不上。
-3. **空景與角色同模型、同參考圖**：不可把純背景切給偏寫實攝影感的模型（如 `soul_location`）單獨生成，否則微縮材質與光影會和角色偶格格不入；背景與關鍵幀必須使用與角色相同的模型與同一組風格文字關鍵字；有角色出場時才帶入該角色的設定稿。
-4. **先草稿、後精修**：探索構圖與分鏡用 `z_image` 或 `gpt_image_2_6` 的 `1k`＋`--quality low`；確認後才出 `2k` 定稿。微調服裝或配件時一律帶入 `--image` 做改圖，不從零重抽。
-5. **動態測試用正片同一個模型的草稿模式**：不要跨廠牌混測動態（不同廠牌的物理與運鏡節奏無法直接沿用）。測動態用 `seedance_2_5 --draft true`，確認節奏後再用同一個模型正式出片。只想粗略試構圖時，可用更便宜的 `seedance_2_0_mini`。
-6. **送單前查點數**：執行影片或批次任務前，先用 `higgsfield account status` 檢查餘額，並用 `higgsfield generate cost <model> <參數>` 確認實際單價。
+1. **從零生圖用 `gpt_image_2_6`**：走 `scripts/gen-image.sh`，腳本會把風格檔（預設 `scripts/style-prompt.txt`，可用 `HF_STYLE_FILE` 換）的文字加在 prompt 前面。
+2. **細節微調用 `seedream_5_5`**：`edit` 模式預設就是它（第一張參考圖是底圖，比例跟底圖走，不加風格文字）。GPT 以上一張為底連續改圖會越改越「燒」，Seedream 連改較穩、指令照得準（見 `PITFALLS.md` 第 5 節）。要用別的模型就設 `HF_IMAGE_MODEL`。
+3. **先草稿、後精修**：探索構圖與分鏡用 `z_image` 或 `gpt_image_2_6` 的 `1k`＋`--quality low`；確認後才出 `2k` 定稿。微調服裝或配件時用 `edit` 模式改圖，不從零重抽。
+4. **動態測試用正片同一個模型的草稿模式**：測出的運鏡與節奏才能直接沿用。測動態用 `seedance_2_5 --draft true`，確認節奏後再正式出片。只想粗略試構圖時，可用更便宜的 `seedance_2_0_mini`。
+5. **送單前查點數**：執行影片或批次任務前，先用 `higgsfield account status` 檢查餘額，並用 `higgsfield generate cost <model> <參數>` 確認實際單價。
 
 ---
 
@@ -63,7 +62,8 @@
 | 製作階段／任務 | 推薦模型／工具 | 選擇理由與省點策略 |
 |---|---|---|
 | **分鏡草圖／構圖試錯** | `z_image` / `gpt_image_2_6`（`1k`＋`--quality low`） | 單價最低；草圖本來就會丟掉，只用來快速確認鏡頭構圖。 |
-| **定風格／角色初稿／設定稿／改圖／空景／關鍵幀** | `gpt_image_2_6` | **全程統一用同一模型**確保角色、道具與微縮背景材質一致；測試先用 `1k`，定稿用 `2k`，改圖指令最準、重抽率最低。 |
+| **定風格／角色初稿／設定稿／空景／關鍵幀** | `gpt_image_2_6` | 從零生圖；測試先用 `1k`，定稿用 `2k`。 |
+| **細節微調（手指、表情、配件、局部修正）** | `seedream_5_5`（`edit` 模式預設） | 連改不會越改越燒，只動要改的地方；改後對照原圖看一次顏色。 |
 | **動態預覽／運鏡測試** | `seedance_2_5 --draft true`（粗略試構圖可用 `seedance_2_0_mini`） | 和正片同一個模型，測出的運鏡與節奏最能沿用到正片，避免跨廠重測。 |
 | **正式正片動畫鏡頭（I2V）** | `seedance_2_5` | 僅用於已定案的關鍵幀（`--mode omni_reference`、`1080p`、`--generate_audio false`）；不開 `4k`。 |
 | **角色台詞配音（TTS）** | `qwen_audio_tts` / `inworld_text_to_speech` / 外部配音 | 先產出乾淨無雜音的乾聲台詞音檔（Dry Voice）。 |
@@ -83,6 +83,7 @@
 | `gpt_image_2_6` `2k` `medium` | 1 |
 | `gpt_image_2_6` `1k` `high` | 1.5 |
 | `gpt_image_2_6` `2k` `high` | 2.75 |
+| `seedream_5_5` `2k`（2026-12-08 估價） | 1.5 |
 | `nano_banana_2_lite`（不建議，比 `gpt_image_2_6` 低品質貴） | 1 |
 | `seedance_2_0_mini` `720p` 5 秒 | 5 |
 | `seedance_2_5 --draft true` 5 秒 | 15 |
