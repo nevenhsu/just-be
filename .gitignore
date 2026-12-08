@@ -2,3 +2,18 @@
 dist/
 .DS_Store
 node_modules/
+
+# 影音不上傳（PRODUCTION.md）
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.aiff
+*.fcpxml
+*.fcpbundle/
+# 未壓縮原檔留本機，上傳壓縮過的 JPG
+ref/**/*.png
+ref/*.HEIC
