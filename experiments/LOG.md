@@ -93,3 +93,9 @@
 | 2026-12-09 | works/W06-海鷗/panels/p2-v24、p3-v32（-viewfinder） | viewfinder.sh 拿掉右側測光燈，窗口置中 | 沒有測光燈 | ✅ | — |
 | 2026-12-09 | works/W06-海鷗/panels/p1-v18、p2-v25、p3-v33、p4-v36（-guide）→ p1-v19、p2-v27、p3-v34、p4-v37（-ai）→ p1-v20、p2-v28、p3-v35、p4-v38（-shadow）、p2-v29、p3-v36（-viewfinder） | 先本機畫底稿（add-shadows.py --shape simple --alpha 0.2 --blur 16，四格統一），再 nano_banana_3＋遮罩只框沙地照底稿重畫，最後把人物／鷗／木樁的框從底稿貼回 | 四格影子一致：簡單、淡、長，每個個體一條 | ✅ AI 照底稿走、沒加新影子；第 2 格影子很淡 | — |
 | 2026-12-09 | works/W06-海鷗/panels/p1-v21、p2-v30、p3-v37、p4-v39（-sd）→ p1-v22、p2-v31、p3-v38、p4-v40（-final） | seedream_5_5＋紅框（使用者要求）：以底稿影子為方向，重畫成簡單、淡、長的自然影子；整張採用，第 2、3 格再套觀景窗 | 影子自然、四格一致 | 待使用者看；Seedream 整張微重畫、物件偏移十幾 px，所以不能只貼框內；手指、條紋、小屋檢查過沒變 | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k1～k4-v1 | nano_banana_3（HF_RATIO=9:16 edit）：四張定稿擴成 Story 關鍵幀；第 2、3 格用無觀景窗底圖並要求拿掉暗框 | 角色、細節不變，天空和沙灘延伸 | 待使用者確認；輸出 900×1600；第 4 格角色偏小、下方沙地多 | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k4-v2 | nano_banana_3（HF_RATIO=9:16 edit）：prompt 寫明拉近約 1.6 倍、下方不留大片沙地 | 角色變大 | ✅ 兩人和海鷗明顯變大，手指、帽子、刺繡、薯條筒都保留 | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k4-v2 | 使用者看過 | — | ❌ 拉近後比例怪，改回 k4-v1。關鍵幀定為 k1～k4-v1（總覽 keyframes/W06-story-keyframes.jpg） | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k0-open-v1、k5-end-v1 | nano_banana_3（HF_RATIO=9:16 edit，附設定稿）：以 k1 生「前幾秒」開頭、以 k4 生「後幾秒」結尾（新分鏡概念：格子在影片中段） | 開頭：還沒托太陽；結尾：拉遠、太陽沉一半、海鷗飛走 | 待使用者確認 | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k5-end-v2 | nano_banana_3（HF_RATIO=9:16 edit）：結尾重生，逐隻寫海鷗新動作、薯條筒變空 | 海鷗動作和 k4 不同 | ✅ v1 海鷗姿勢照抄 k4（使用者指出）；v2 每隻都換了動作 | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k5-end-v3、v4 | nano_banana_3＋遮罩（附 marks/k4-posts-ref.jpg）：防波堤改回兩根舊木樁；再框一次清掉舊倒影 | 木樁樣式、數量對齊 k4 | ✅ 兩根（左高右矮、右邊頂端裂開），倒影清乾淨 | — |

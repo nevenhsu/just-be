@@ -11,15 +11,16 @@
 #   框選改圖：設 HF_BOX="x,y,w,h"（底圖像素座標，多個框用 ; 隔開），只改框內。
 #   nano_banana_3 用真正的遮罩（框外完全不動）；其他模型改用紅框副本當第二張參考圖。
 #   edit 預設 nano_banana_3；細節修改都要加 HF_BOX 框住要改的地方。
+#   換比例：設 HF_RATIO（如 9:16、16:9），把定稿擴成影片／Story 關鍵幀用的參考圖（預設模型 nano_banana_3）。
 # 參考圖：畫面裡出場角色的設定稿，需要時加風格參考圖（如 ref/style-clay.jpg）。
 # 畫面描述用英文效果較好。scripts/style-prompt.txt 的共用畫風會自動加在前面。
 # 環境變數：HF_STYLE_FILE（預設 scripts/style-prompt.txt，實驗時可換別的風格文字檔）、
-#           HF_IMAGE_MODEL（生圖預設 gpt_image_2_6；edit 預設 nano_banana_3，可改 seedream_5_5）、HF_BOX、HF_RESOLUTION（預設 2k）、
+#           HF_IMAGE_MODEL（生圖預設 gpt_image_2_6；edit 預設 nano_banana_3，可改 seedream_5_5）、HF_BOX、HF_RATIO、HF_RESOLUTION（預設 2k）、
 #           HF_QUALITY（預設 medium；草稿可用 low；只對 gpt_image 有效）、IMAGE_MAX_PX（預設 1600）
 set -euo pipefail
 
 if [ $# -lt 3 ]; then
-  sed -n '2,19p' "$0" >&2
+  sed -n '2,20p' "$0" >&2
   exit 1
 fi
 
@@ -41,7 +42,7 @@ case "$ASPECT" in
   square)    RATIO="1:1" ;;
   portrait)  RATIO="2:3" ;;
   sheet)     RATIO="16:9" ;;
-  edit)      RATIO="auto"; [ $# -ge 1 ] || { echo "edit 要給底圖" >&2; exit 1; } ;;
+  edit)      RATIO="${HF_RATIO:-auto}"; [ $# -ge 1 ] || { echo "edit 要給底圖" >&2; exit 1; } ;;
   *) echo "aspect 必須是 landscape / square / portrait / sheet / edit" >&2; exit 1 ;;
 esac
 
