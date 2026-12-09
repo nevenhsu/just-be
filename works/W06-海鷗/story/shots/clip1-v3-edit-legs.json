@@ -1,0 +1,60 @@
+[
+  {
+    "created_at": "2026-12-09T14:02:02.173949Z",
+    "display_name": "Seedance 2.5",
+    "id": "dbe99cdd-e218-405b-99bd-78a0abcf308b",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 6,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "5696ed8f-5e84-4f42-b969-1ab68933d8e9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/5696ed8f-5e84-4f42-b969-1ab68933d8e9.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "3c8e77c8-0a54-4697-9373-802938825519",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/3c8e77c8-0a54-4697-9373-802938825519.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "75837ef6-06a9-4afe-b3fe-e6d321e3fbe1",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/75837ef6-06a9-4afe-b3fe-e6d321e3fbe1.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "video_edit",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Change ONLY the boy's legs. Between his shorts and his boots, his legs are thin twisted braided brown cord, like a rope puppet's legs, exactly as in the boy's design sheet (third image). The girl's legs stay as they are (thin braided cord, as in her design sheet). Everything else stays exactly the same as the input video: every movement, timing, pose, camera move, faces, eyes, hair, clothes, lighting, background and the girl's acting. Handmade felt and clay stop-motion look. Reference images: the first is the girl's design sheet, the second is the boy's design sheet, used only for character appearance.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1827752686,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_140202_dbe99cdd-e218-405b-99bd-78a0abcf308b.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_140202_dbe99cdd-e218-405b-99bd-78a0abcf308b_thumbnail.webp"
+  }
+]

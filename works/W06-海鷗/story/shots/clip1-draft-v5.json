@@ -1,0 +1,60 @@
+[
+  {
+    "created_at": "2026-12-09T14:18:09.986556Z",
+    "display_name": "Seedance 2.5",
+    "id": "c29c77e3-33de-4f7d-9a85-919aaa7f49c2",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "ed2d3224-2762-4ec2-ac49-cfbc0e55a5c1",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/ed2d3224-2762-4ec2-ac49-cfbc0e55a5c1.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "8260b6c0-6723-4161-a77b-b132efd5d86f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/8260b6c0-6723-4161-a77b-b132efd5d86f.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "792cf9a1-ec61-42f1-aa4b-231e165ed44e",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/792cf9a1-ec61-42f1-aa4b-231e165ed44e.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "The first image is the scene keyframe: use it for set, lighting, composition and the characters' positions; the video starts from this scene. The other images are character design sheets: use them only for how the characters look. Real-time speed throughout, NOT slow motion; natural, relaxed, candid acting like a casual vlog, not staged or theatrical; something small is always moving, never frozen. 0-1.5s: the girl stands holding her paper cone of chips, shifts her weight and turns her head to glance back at the setting sun. 1.5-3s: she gets an idea, grins, and casually stretches out her open palm so the sun looks like it is sitting on her palm, glancing back at the boy with a playful smile, her hand moving naturally, not a held pose. Meanwhile in the left foreground the boy, seen over his shoulder, holds his vintage film camera to his eye; his index finger rests on the shutter button on TOP of the camera. 3-4s: his finger presses the shutter button on top of the camera with a small natural press; she laughs softly, her palm still under the sun. 4-5s: she lowers her hand a little and keeps smiling, chips cone in her other hand; he lowers the camera slightly to look. Gentle waves. Light, natural handheld-feeling push-in from behind the boy's shoulder at normal speed, the boy stays in frame. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere. Handmade stop-motion miniature, clay and wool-felt puppets. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Both children's legs, between the shorts or dress hem and the boots, are thin twisted braided brown cord like rope puppet legs, exactly as in the design sheets, never bare skin and never trousers or tights. Keep faces (tiny solid dot eyes, faint thin brows), outfits, beret, five-finger hands and colours exactly as in the design sheets. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 925209440,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_141809_c29c77e3-33de-4f7d-9a85-919aaa7f49c2.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_141809_c29c77e3-33de-4f7d-9a85-919aaa7f49c2_thumbnail.webp"
+  }
+]

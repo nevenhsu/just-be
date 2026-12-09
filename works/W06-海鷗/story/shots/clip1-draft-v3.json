@@ -1,0 +1,44 @@
+[
+  {
+    "created_at": "2026-12-09T09:34:51.861638Z",
+    "display_name": "Seedance 2.5",
+    "id": "9cf04b2b-5ac3-42e1-84e1-a27d414a1863",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "7b87c55d-cd80-45b3-beea-8ff7491efeb1",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/7b87c55d-cd80-45b3-beea-8ff7491efeb1.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Use the reference image for characters, set, lighting and composition; the video starts from this scene. 0-1.5s: the girl stands holding her paper cone of chips, then turns her head to glance back at the setting sun. 1.5-2.5s: she gets an idea and slowly raises her open palm under the sun as if holding it. 2.5-4s: she adjusts her pose on tiptoe and smiles proudly, holding still; in the left foreground the boy, seen over his shoulder, steadies his vintage film camera and slowly presses the shutter. 4-5s: everyone holds still. Gentle waves. Very slow, steady push-in from behind the boy's shoulder, the boy stays in frame. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere, calm unhurried pacing with natural ease-in and ease-out. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference image. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1860082227,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_093451_9cf04b2b-5ac3-42e1-84e1-a27d414a1863.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_093451_9cf04b2b-5ac3-42e1-84e1-a27d414a1863_thumbnail.webp"
+  }
+]

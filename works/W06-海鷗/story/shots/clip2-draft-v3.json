@@ -1,0 +1,44 @@
+[
+  {
+    "created_at": "2026-12-09T09:34:53.085184Z",
+    "display_name": "Seedance 2.5",
+    "id": "c16feec9-5be1-4688-823b-9319c8e2e867",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "bfea9ca4-5f3b-4bd7-91c4-9db53903229c",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/bfea9ca4-5f3b-4bd7-91c4-9db53903229c.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Use the reference image for characters, set, lighting and composition; this is the moment around the first second. 0-1s: a silver gull swoops in from the upper left and snatches one chip from the girl's paper cone with wings spread wide; the wind from its wings lifts her mustard beret off her head. 1-3s: she gasps, one foot lifted, chip crumbs flying; the gull beats its wings and flies off to the right with the chip in its beak; the beret tumbles down toward the sand. 3-5s: she watches the gull go, mouth open in surprise. Handheld camera, slightly tilted and shaky, following the gull. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere, calm unhurried pacing with natural ease-in and ease-out. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference image. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 337701468,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_093453_c16feec9-5be1-4688-823b-9319c8e2e867.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_093453_c16feec9-5be1-4688-823b-9319c8e2e867_thumbnail.webp"
+  }
+]

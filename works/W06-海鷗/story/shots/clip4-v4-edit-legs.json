@@ -1,0 +1,68 @@
+[
+  {
+    "created_at": "2026-12-09T14:02:06.784751Z",
+    "display_name": "Seedance 2.5",
+    "id": "7c378018-8e28-4a86-98df-4957e3b4177a",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 6,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "cfec6e4a-d014-4e6a-bbc5-7dfec9d575a7",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/cfec6e4a-d014-4e6a-bbc5-7dfec9d575a7.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "42c8dde9-65ff-4c38-8d0e-6be88901b0e3",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/42c8dde9-65ff-4c38-8d0e-6be88901b0e3.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "906c13f8-674d-44f8-90f0-9bcd4efbc502",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/906c13f8-674d-44f8-90f0-9bcd4efbc502.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f1608c28-33a6-4d88-9474-a87e6d6f4aae",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/f1608c28-33a6-4d88-9474-a87e6d6f4aae.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "video_edit",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Change ONLY the legs of the two children. Between the girl's dress hem and her boots, and between the boy's shorts and his boots, the legs are thin twisted braided brown cord, like rope puppet legs, exactly as in their design sheets. Everything else stays exactly the same as the input video: every movement and timing, all the seagulls and their actions, the fries, the camera pull-back, faces, eyes, hair, beret, clothes, lighting and background. Handmade felt and clay stop-motion look. Reference images: girl design sheet, boy design sheet, seagull design sheet, used only for character appearance.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1815556861,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_140206_7c378018-8e28-4a86-98df-4957e3b4177a.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_140206_7c378018-8e28-4a86-98df-4957e3b4177a_thumbnail.webp"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "created_at": "2026-12-09T14:18:17.365817Z",
+    "display_name": "Seedance 2.5",
+    "id": "e3462d4c-5c4a-46ee-a23e-623a4acd637c",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "a2c4f716-3311-458d-be6f-2481d18b2b2e",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/a2c4f716-3311-458d-be6f-2481d18b2b2e.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "465bda29-dc00-4166-b97c-4254dbc8d00f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/465bda29-dc00-4166-b97c-4254dbc8d00f.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "b2a2a3c2-eabb-4eef-8cf8-67b96c2e758f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/b2a2a3c2-eabb-4eef-8cf8-67b96c2e758f.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "17c08d27-75aa-407f-81b5-6bfa2cc8ca18",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/17c08d27-75aa-407f-81b5-6bfa2cc8ca18.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "The first image is the scene keyframe: use it for set, lighting, composition and the characters' positions; the video starts from this scene. The other images are character design sheets: use them only for how the characters look. Real-time speed. The seagulls behave like REAL living gulls, lively and organic, NOT like robot birds or wind-up mechanical toys: they waddle with their bodies rocking side to side and heads bobbing forward with each step, peck quickly and greedily, tilt their heads to look, give sudden quick wing flaps and feather shakes; every gull has its own different rhythm and timing, never synchronized, never symmetric, never stiff or frozen; every movement happens only once, no repeated or looping motions. 0-2s: in front, two gulls each grip one end of the same chip in their beaks in a real tug-of-war: they lean back, their feet scrabble and slip in the sand, wings half-open flapping hard, heads shaking side to side, the pull goes back and forth. The chip snaps in two: the winner stumbles backward, tosses its head up and gulps its piece down in a few quick swallows; the other piece flies forward and lands beside a third gull, who startles for a moment then quickly pecks it up and eats it; the loser, beak empty, tilts its head, shakes its feathers and wanders off. Meanwhile, seen from behind, the boy and the girl sit side by side on the sand watching the sunset. 2-3.5s: the sun slowly sinks halfway into the sea; the girl slowly leans and rests her head on the boy's shoulder; the gulls keep pecking at crumbs around the tipped-over empty chip cone. 3.5-5s: the full gulls settle down one by one at different moments: two plop down side by side, one tucks its head into its wing, the small gull hops toward the girl, and one runs a few steps, flaps and flies off toward the sun. One slow, smooth, continuous pull-back with a slight tilt up toward the sun, no cut. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere. Handmade stop-motion miniature, clay and wool-felt puppets. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Both children's legs, between the shorts or dress hem and the boots, are thin twisted braided brown cord like rope puppet legs, exactly as in the design sheets, never bare skin and never trousers or tights. Keep faces, outfits, beret, five-finger hands and colours exactly as in the design sheets. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 572008959,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_141817_e3462d4c-5c4a-46ee-a23e-623a4acd637c.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_141817_e3462d4c-5c4a-46ee-a23e-623a4acd637c_thumbnail.webp"
+  }
+]

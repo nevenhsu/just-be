@@ -1,0 +1,60 @@
+[
+  {
+    "created_at": "2026-12-09T10:34:55.794157Z",
+    "display_name": "Seedance 2.5",
+    "id": "c51feff2-26f2-43c8-8cf5-299437c85782",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "47a4141d-ccde-49ce-b4a3-76d36e5259b7",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/47a4141d-ccde-49ce-b4a3-76d36e5259b7.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f37fcdf5-4bbc-4354-aeec-926e551b8197",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/f37fcdf5-4bbc-4354-aeec-926e551b8197.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "fc1e891a-21b6-4c35-a48d-71df713755e9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/fc1e891a-21b6-4c35-a48d-71df713755e9.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "The first reference image is the scene; the other reference images are character design sheets, use them only for how the characters look, do not copy their poses, layout or grey background. The girl must match the girl design sheet exactly: when calm, her eyes are very small solid dark dots painted on the clay face like the sheet, no whites, no shine, never big round eyes; her eyebrows are always thin, faint, short soft lines that never get thicker, darker or bigger. Real-time speed, natural and lively puppet acting, never slow motion, never frozen: something is always moving until the last frame. 0-1.1s: she stands holding her paper cone of chips, her beret on her head, with a natural relaxed smile and tiny solid dot eyes. 1.1-1.3s: a silver gull darts in FAST from outside the frame at the upper left and snatches one chip from her cone in one quick swoop, without touching her face; the wind from its wings knocks her mustard beret off. 1.3-2s: startled, she opens her mouth wide in a gasp and her eyes open wide showing the whites; she lurches back with one foot lifted; a few chips spill from the cone, fall and land on the sand at her feet and STAY there, visible until the end; the gull flies out of the frame to the right with its chip. 2-3.5s: the beret tumbles down and lands on the sand beside the spilled chips and stays there; she wobbles, regains her balance and turns to look off-frame to the right where the gull flew; her mouth relaxes naturally (not stuck in an O, not forced shut), her eyes ease back into tiny dots. 3.5-5s: looking off-frame at the gull, she can't help it and bursts out laughing, shoulders shaking a little. Quick handheld camera whip following the gull, then it keeps gently drifting, never locked still. Nothing appears or disappears: the spilled chips and the beret stay on the sand once they land. One continuous shot, no cuts. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind her, soft faint long shadows toward the camera. Braided cord legs, five-finger hands. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 2065351155,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_103455_c51feff2-26f2-43c8-8cf5-299437c85782.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_103455_c51feff2-26f2-43c8-8cf5-299437c85782_thumbnail.webp"
+  }
+]

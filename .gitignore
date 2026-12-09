@@ -17,3 +17,5 @@ node_modules/
 # 未壓縮原檔留本機，上傳壓縮過的 JPG
 ref/**/*.png
 ref/*.HEIC
+# 剪輯暫存（對照圖、舊版腳本）
+works/*/story/edit/tmp/

@@ -1,0 +1,68 @@
+[
+  {
+    "created_at": "2026-12-09T14:25:32.173338Z",
+    "display_name": "Seedance 2.5",
+    "id": "458953e8-b7cd-44a0-8895-2cd5a4709900",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 6,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "eb7abb8f-3a9c-4660-9e75-0f03f1bfa785",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/eb7abb8f-3a9c-4660-9e75-0f03f1bfa785.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "c6cc653b-2311-4148-a137-8c8ee59b58e9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/c6cc653b-2311-4148-a137-8c8ee59b58e9.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "6a5d3e11-eabd-4720-b0ec-877410b6484b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/6a5d3e11-eabd-4720-b0ec-877410b6484b.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "c12bcae1-9e69-47b6-af40-4b82b180f9e5",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/c12bcae1-9e69-47b6-af40-4b82b180f9e5.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "The first image is the scene keyframe: use it for set, lighting, composition and the characters' positions; the video starts from this scene. The other images are character design sheets: use them only for how the characters look. Real-time speed. The seagulls behave like REAL living gulls, lively and organic, NOT like robot birds or wind-up mechanical toys: they waddle with their bodies rocking side to side and heads bobbing forward with each step, peck quickly and greedily, tilt their heads to look, give sudden quick wing flaps and feather shakes; every gull has its own different rhythm and timing, never synchronized, never symmetric, never stiff or frozen; every movement happens only once, no repeated or looping motions. 0-2s: in front, two gulls each grip one end of the same chip in their beaks in a real tug-of-war: they lean back, their feet scrabble and slip in the sand, wings half-open flapping hard, heads shaking side to side, the pull goes back and forth. The chip snaps in two: the winner stumbles backward, tosses its head up and gulps its piece down in a few quick swallows; the other piece flies forward and lands beside a third gull, who startles for a moment then quickly pecks it up and eats it; the loser, beak empty, tilts its head, shakes its feathers and wanders off. Meanwhile, seen from behind, the boy and the girl sit side by side on the sand watching the sunset. 2-3.5s: the sun slowly sinks halfway into the sea; the girl slowly leans and rests her head on the boy's shoulder; the gulls keep pecking at crumbs around the tipped-over empty chip cone. 3.5-5s: the boy feels her head on his shoulder and gently tilts his head over to rest it on top of hers, so their two heads lean together as they watch the sunset; their bodies keep breathing softly with small natural movements, never frozen; meanwhile the full gulls settle down one by one at different moments: two plop down side by side, one tucks its head into its wing, the small gull hops toward the girl. 5-6s: the two children stay with their heads leaning together; one gull runs a few steps, flaps and flies off toward the sun. One slow, smooth, continuous pull-back with a slight tilt up toward the sun, no cut. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere. Handmade stop-motion miniature, clay and wool-felt puppets. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Both children's legs, between the shorts or dress hem and the boots, are thin twisted braided brown cord like rope puppet legs, exactly as in the design sheets, never bare skin and never trousers or tights. Keep faces, outfits, beret, five-finger hands and colours exactly as in the design sheets. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1712050366,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_142532_458953e8-b7cd-44a0-8895-2cd5a4709900.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_142532_458953e8-b7cd-44a0-8895-2cd5a4709900_thumbnail.webp"
+  }
+]

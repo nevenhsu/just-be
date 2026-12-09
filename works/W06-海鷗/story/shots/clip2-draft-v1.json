@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-12-09T09:24:39.51913Z",
+    "display_name": "Seedance 2.5",
+    "id": "3dae6103-cfcc-4ff3-bbff-4fcd643c1bbe",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 7,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "7aa7e67d-1070-4004-ab57-de819dbd0b86",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/7aa7e67d-1070-4004-ab57-de819dbd0b86.jpg"
+          },
+          "role": "start_image"
+        },
+        {
+          "data": {
+            "id": "81680c22-7a0e-4118-b123-3d10f2c92400",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/81680c22-7a0e-4118-b123-3d10f2c92400.jpg"
+          },
+          "role": "end_image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Start: a silver gull dives in, snatches one chip from the girl's paper cone with wings spread wide; the wind from its wings lifts her mustard beret off into the air; she gasps, one foot lifted, chip crumbs flying. Then the gull lands on the wooden post and stands proudly holding the chip crosswise in its beak; the girl recovers, laughs and leans in with her head toward the gull, raising the half-empty chip cone, her beret lying on the sand — ending exactly on the end frame. Handheld camera, slightly tilted and shaky at first, then steadies into the final composition. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference frames. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 317610393,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_092439_3dae6103-cfcc-4ff3-bbff-4fcd643c1bbe.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_092439_3dae6103-cfcc-4ff3-bbff-4fcd643c1bbe_thumbnail.webp"
+  }
+]

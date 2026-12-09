@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-12-09T10:28:25.500698Z",
+    "display_name": "Seedance 2.5",
+    "id": "2ff5cc55-9718-47b8-b9bf-1deb01498376",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 6,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "6539d363-cb35-4468-953e-782665450d10",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/6539d363-cb35-4468-953e-782665450d10.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "b9a3d47b-8efc-47c2-bb2f-47c25cc0ef34",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/b9a3d47b-8efc-47c2-bb2f-47c25cc0ef34.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "video_edit",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Edit only the girl's eyes and eyebrows; keep every motion, timing, camera move, the gull, the chips, the beret, the background and lighting exactly as in the video. Eyes in every frame: tiny solid warm dark-brown (cocoa) dots painted on the clay face, NO white of the eye, no shine. Eyebrows in every frame: the same very thin, short, faint, soft brown lines as in the first second of the video, small and delicate like on the design sheet. After the gull startles her, the brows only lift slightly higher on her forehead and tilt a little; they must NOT grow thicker, darker, longer or bigger, no bold black arcs, no cartoon brows. Keep the brow size and thickness identical from the first frame to the last.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1296704285,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_102825_2ff5cc55-9718-47b8-b9bf-1deb01498376.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_102825_2ff5cc55-9718-47b8-b9bf-1deb01498376_thumbnail.webp"
+  }
+]

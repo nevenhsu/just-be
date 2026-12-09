@@ -1,0 +1,25 @@
+[
+  {
+    "created_at": "2026-12-09T12:08:04.37269Z",
+    "display_name": "Seed Audio 1.5",
+    "id": "00cdcbf2-c52b-465a-a803-067b500c8a4c",
+    "job_type": "seed_audio_1_5",
+    "min_result_url": null,
+    "params": {
+      "batch_size": 1,
+      "dialogue_enhancement": "off",
+      "format": "wav",
+      "glossaries": [],
+      "loudness_rate": 0,
+      "medias": [],
+      "mode": "generate",
+      "pitch_rate": 0,
+      "prompt": "A cute little seagull happily cooing two or three soft short rounded notes, 'koo, koo-koo', slightly higher pitched and gentle, sweet and affectionate like it is cheerfully agreeing, not deep, not raspy, not shrill, about 0.8 seconds, isolated sound effect, close-miked, no music, no background noise, let it ring out naturally with no fade.",
+      "sample_rate": 48000,
+      "speech_rate": 0,
+      "voices": []
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_120804_00cdcbf2-c52b-465a-a803-067b500c8a4c.wav",
+    "status": "completed"
+  }
+]

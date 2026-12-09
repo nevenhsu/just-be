@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-12-09T09:29:21.30559Z",
+    "display_name": "Seedance 2.5",
+    "id": "6f1ed425-47cb-4876-ad60-8b0fbdc0f8e3",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "bbe4d2d0-4c23-4c95-8905-6f91a0fc5cdd",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/bbe4d2d0-4c23-4c95-8905-6f91a0fc5cdd.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "a05f92bb-391f-4730-a4de-57a6b5dd57a3",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/a05f92bb-391f-4730-a4de-57a6b5dd57a3.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Use the reference images for characters, set, lighting and composition: the first image is how the scene looks at the start, the second image is how it ends. 0-2s: seen from behind, the boy and the girl sit upright side by side on the sand watching the sunset; the tipped-over chip cone lies on the sand while gulls peck at chips, two gulls tug the same chip, others just stand; the first gull stands beside the girl. 2-3.5s: the sun slowly sinks halfway into the sea; the girl slowly leans and rests her head on the boy's shoulder. 3.5-5s: the chips are all eaten and the cone is empty; the full gulls each settle into a new pose, no more pecking: two gulls sit down side by side, one tucks its head into its wing to sleep, the small gull walks toward the girl, one nestles beside her, and one flies off toward the sun. Slow, steady pull-back with a slight tilt up toward the sun. One continuous shot, no cuts, no scene jumps, calm unhurried pacing with natural ease-in and ease-out. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference images. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 807094613,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_092921_6f1ed425-47cb-4876-ad60-8b0fbdc0f8e3.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_092921_6f1ed425-47cb-4876-ad60-8b0fbdc0f8e3_thumbnail.webp"
+  }
+]

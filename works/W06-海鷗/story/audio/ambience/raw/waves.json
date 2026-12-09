@@ -1,0 +1,25 @@
+[
+  {
+    "created_at": "2026-12-09T11:57:26.184986Z",
+    "display_name": "Seed Audio 1.5",
+    "id": "9ae48043-6fd8-48bc-9aa2-3f78854ab67a",
+    "job_type": "seed_audio_1_5",
+    "min_result_url": null,
+    "params": {
+      "batch_size": 1,
+      "dialogue_enhancement": "off",
+      "format": "wav",
+      "glossaries": [],
+      "loudness_rate": 0,
+      "medias": [],
+      "mode": "generate",
+      "pitch_rate": 0,
+      "prompt": "Gentle calm small waves softly lapping on a sandy beach at sunset, slow soothing rhythm, with a few soft distant seagull calls now and then, quiet and relaxing, steady and continuous with no fade in or fade out, seamless loopable ambience, about 15 seconds, no music, no voices, no wind noise.",
+      "sample_rate": 48000,
+      "speech_rate": 0,
+      "voices": []
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_115726_9ae48043-6fd8-48bc-9aa2-3f78854ab67a.wav",
+    "status": "completed"
+  }
+]

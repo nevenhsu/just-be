@@ -99,3 +99,81 @@
 | 2026-12-09 | works/W06-海鷗/keyframes/k0-open-v1、k5-end-v1 | nano_banana_3（HF_RATIO=9:16 edit，附設定稿）：以 k1 生「前幾秒」開頭、以 k4 生「後幾秒」結尾（新分鏡概念：格子在影片中段） | 開頭：還沒托太陽；結尾：拉遠、太陽沉一半、海鷗飛走 | 待使用者確認 | — |
 | 2026-12-09 | works/W06-海鷗/keyframes/k5-end-v2 | nano_banana_3（HF_RATIO=9:16 edit）：結尾重生，逐隻寫海鷗新動作、薯條筒變空 | 海鷗動作和 k4 不同 | ✅ v1 海鷗姿勢照抄 k4（使用者指出）；v2 每隻都換了動作 | — |
 | 2026-12-09 | works/W06-海鷗/keyframes/k5-end-v3、v4 | nano_banana_3＋遮罩（附 marks/k4-posts-ref.jpg）：防波堤改回兩根舊木樁；再框一次清掉舊倒影 | 木樁樣式、數量對齊 k4 | ✅ 兩根（左高右矮、右邊頂端裂開），倒影清乾淨 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-draft-v1 | seedance_2_5 draft 5s 9:16（start k0-open-v1，--image k1-v1），15 點；3 段平行送單 | 站定→托太陽、男主角肩後推近 | 待使用者確認：中段到 k1 姿勢，帽子刺繡、包包邊、麻花繩腿都對 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v1 | seedance_2_5 draft 7s 9:16（start k2-v1，end k3-v1），21 點 | 搶薯條→落木樁合照，手持晃動後穩住 | 待使用者確認：動作連續無跳接、收在 k3；帽子在空中飄到約 2.5 秒後直接出現在沙上，沒看到落地 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip3-draft-v1 | seedance_2_5 draft 5s 9:16（start k4-v1，end k5-end-v4），15 點；prompt 逐隻寫海鷗新動作 | 海鷗吃飽換動作、拉遠帶夕陽 | 待使用者確認：海鷗並排坐、埋頭睡、一隻飛向夕陽，沒有照抄 k4；薯條筒變空 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1～3-draft-v1 | 使用者看過 | — | ❌ 鎖起訖幀（--start-image／--end-image）節奏和轉場怪；改成只用參考圖 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-draft-v2 | seedance_2_5 draft 5s，只用 --image k0、k1 當參考，prompt 寫逐秒節奏，15 點 | 節奏自然、男主角留在畫面 | 待使用者確認：回頭→托太陽→停住，一鏡到底無跳接，男主角全程在框內 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v2 | seedance_2_5 draft 7s，只用 --image k2、k3，21 點 | 帽子落地、連續 | 待使用者確認：多了戴帽站著的起始，海鷗搶食→帽子落到腳邊→落木樁→合照，無跳接 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip3-draft-v2 | seedance_2_5 draft 5s，只用 --image k4、k5，15 點 | 一鏡到底拉遠 | ⚠️ 3.54 秒硬切到 k5 的遠景（scene 0.21），不是拉遠；海鷗換姿勢對 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1～3-draft-v2 | 使用者看過 | — | ❌ 改成每段只放一張參考圖；第 2、3 格拆成兩段（合併會憑空冒東西）。寫進 PRODUCTION、PITFALLS 第 9 節 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1～4-draft-v3 | seedance_2_5 draft 5s 9:16，每段只放一張 --image（k0、k2、k3、k4），逐秒 prompt，4 段平行共 60 點 | 無跳接、無憑空物品 | 待使用者確認：4 段 scene 偵測都沒有硬切；帽子戴著→飛起→落沙一路連續；clip4 拉遠連續但海鷗收尾換姿勢不明顯，結尾還有薯條 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-draft-v3 | 使用者看過 | — | ✅ 第 1 段通過；工作流改成草稿 480 確認後 upscale 1080（bytedance_video_upscale，standard 1／pro 10 點） | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-v3-1080-standard | bytedance_video_upscale 1080p aigc standard，1 點 | 1080×1920、畫面和草稿一致 | 待使用者確認（輸出 1080×1918） | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k3-close-v1 | nano_banana_3（HF_RATIO=9:16 edit，附 girl、gull 設定稿）：k3 拉近到頭到膝、合照互動 | 第 3 段改參考圖 | ✅ 約 2/3 身，麻花繩腿、包包邊、裙襬縫線都對 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v4 | seedance_2_5 draft 5s，--image k2，prompt：畫面外快速飛入飛出、眼睛先黑點受驚才有眼白、非慢動作，15 點 | 快、真速度 | 待確認：0.7 秒從左上飛入、1.5 秒飛出右邊；眼睛黑點→受驚出眼白；帽子落沙；2.3 秒後靜止 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip3-draft-v4 | seedance_2_5 draft 5s，--image k3-close-v1，合照互動，15 點 | 拉近、合照 | 待確認：海鷗飛落木樁→她大笑貼臉→一起看鏡頭微笑，無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip4-draft-v4 | seedance_2_5 draft 5s，--image k4，prompt：動作只做一次、不 loop、自然多樣，15 點 | 海鷗自然、不重複 | 待確認：搶完一隻叼走、其他陸續坐下，一隻飛向夕陽；連續拉遠無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-v3-1080-pro | bytedance_video_upscale 1080p aigc pro，10 點 | 和 standard 比較 | 待使用者比較 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2～3-draft-v4 | 使用者看過 | — | ❌ 女主角眼睛不對（clip3 變卡通大眼）；改成場景關鍵幀＋角色設計稿，記 PITFALLS 第 10 節 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2～3-draft-v5 | seedance_2_5 draft 5s，--image 關鍵幀＋girl-sheet＋gull-sheet，眼睛寫成可可色小點，各 15 點 | 眼睛照設計稿 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip1 | 使用者比較 standard／pro | — | ✅ 選 pro（細節較好），第 1 段定稿；工作流寫明一定附設計稿、upscale 用 pro | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v5 | （同上 v5） | — | 待確認：眼睛全程可可色小點，受驚只張大一點；海鷗 0.7 秒飛入、隨即飛出上方；帽子落沙；無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip3-draft-v5 | （同上 v5） | — | ❌ 眼睛對了，但貝雷帽憑空戴回頭上（設計稿有帽）→ PITFALLS 第 10 節補充 | — |
+| 2026-12-09 | ref/characters/girl-sheet-nobaret | nano_banana_3 edit：設計稿拿掉所有貝雷帽 | 不戴帽的鏡頭用 | ✅ 帽子全拿掉，其他不變 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip3-draft-v6 | seedance_2_5 draft 5s，k3-close-v1＋girl-sheet-nobaret＋gull-sheet，prompt 寫不戴帽，15 點 | 眼睛對、不戴帽 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip3-draft-v6 | （同上） | — | 待確認：全程沒戴帽、眼睛可可色小點；海鷗飛落→她大笑貼過去→一起看鏡頭微笑；無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v5 | 使用者看過 | — | ❌ 一開始是苦瓜臉，要先微笑再被嚇到 → v6 prompt 開頭寫笑臉 | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip3、clip4 | 使用者確認 clip3-draft-v6、clip4-draft-v4（「海鷗動作很棒」）→ bytedance_video_upscale 1080p pro，各 10 點 | 定稿 | ✅ 草稿通過，放大中 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v6 | seedance_2_5 draft 5s，k2＋girl-sheet＋gull-sheet，prompt 開頭寫笑臉，15 點 | 先笑再被嚇到 | 待確認：開頭微笑、小點眼；約 1.2 秒海鷗擦過她頭頂（腳一瞬間遮到臉）；帽子落沙；無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v6 | 使用者看過 | — | ❌ 開頭眉毛倒彎、掉下的薯條消失、後半定格、動作不自然 → PITFALLS 第 11 節 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v7 | seedance_2_5 draft 5s，k2＋girl-sheet＋gull-sheet，prompt 每秒排動作、眉毛上揚、掉落物留在沙上、不撞臉，15 點 | 自然、不定格 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v7 | （同上） | — | 待確認：開頭微笑、眉毛上彎；薯條掉在沙上一直留著；帽子落沙；後半站穩→回頭→摸頭→低頭看，沒有定格；無硬切。眼睛有一點小高光 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v7 | 使用者看過 | — | ⚠️ 動作很好；但眼睛又有眼白，眉毛要「笑＝兩端向下 ∩、嚇到＝U」→ PITFALLS 第 11 節 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit1 | seedance_2_5 video_edit draft（--video v7＋girl-sheet），只改眼睛眉毛，18 點 | 保留 v7 動作 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v8 | seedance_2_5 draft，v7 prompt 改眉毛 ∩→U、眼睛全程實心小點，15 點（備案） | 臉對、動作類似 v7 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit1 | （同上） | — | ✅ 動作和 v7 完全一樣（video_edit 可保留動作）；眼睛全程實心小點、開頭眉毛 ∩；⚠️ 受驚後眉毛還是 ∩ 拱起、沒變 U | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v8 | （同上） | — | ❌ 動作和 v7 不同、紙筒被丟到沙上、後段眼睛又有白 → 重跑整段不可靠 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit2 | seedance_2_5 video_edit draft（--video v7），眉毛按秒數寫：0–1.1s ∩、1.2s 起 U，18 點 | 嚇到變 U | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit2 | （同上） | — | ⚠️ 眼睛對、動作同 v7；按秒數寫 U 還是沒用，受驚後眉毛仍是 ∩（兩次 video_edit 都改不出 U） | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit2 | 使用者看過 | — | ❌ 開頭眉毛正常，受驚後眉毛變粗大、形狀不自然 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit3 | seedance_2_5 video_edit draft（--video v7），眉毛全程維持開頭的細淡短線、受驚只微微抬高，18 點 | 眉毛自然 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit4 | seedance_2_5 video_edit draft（--video v7）：只改受驚前 0–1.1s 的眼睛成小點，之後眼白、眉毛照原片，18 點 | 嚇到前小點、嚇到後有眼白、眉毛照原片 | 待確認（edit3 全程去眼白，不符新要求） | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit3 | （同上） | — | 作廢：使用者改成「嚇到後要有眼白」，edit3 全程去眼白不符；未給使用者看 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit4 | （同上） | — | ❌ 眼睛整段變成較大的棕色圓點，嚇到後也沒有眼白；眉毛變成往下斜的擔心眉（倒彎） | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-v7-edit4 | 使用者看過 | — | ❌ 眼睛黑點太大、和設計稿完全不同；另指出嚇到後嘴巴一直嘟著不自然 → PITFALLS 第 11 節 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v9 | seedance_2_5 draft 5s，k2＋girl-sheet＋gull-sheet；使用者確認覆述後送出：表情時間軸（微笑→嚇到張嘴有眼白→自然→看向畫面外海鷗笑出來），15 點 | 表情自然、眼睛照設計稿 | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip2-draft-v9 | （同上） | — | 待確認：開頭微笑小點眼 ✅、嚇到有眼白 ✅、結尾笑出來 ✅、薯條帽子留在沙上 ✅、無硬切；⚠️ 嚇到時嘴只是小 o 沒張大，2–3.5s 仍是 o；受驚後眉毛偏擔心斜 | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip2 | 使用者確認 clip2-draft-v9（後段演出很好；開頭定格靠剪輯剪掉）→ bytedance_video_upscale 1080p pro，10 點 | 定稿 | ✅ 放大中；剪輯從約 1.0 秒（海鷗進場）開始用 | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip3、clip4 | 使用者看過 1080p pro | — | ✅ 定稿 | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip2 | bytedance_video_upscale 1080p pro（clip2-draft-v9），10 點 | 定稿 | ✅ 4 段定稿齊 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-roughcut | 本機 ffmpeg（story/edit/roughcut.sh）：2、3 段疊 9:16 觀景窗、1→2／3→4 插 2 格黑、0 點 | 無聲粗剪 | 待使用者確認：總長 14.6 秒 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-roughcut（v2） | 使用者：第 1 段像慢動作、第 3 段早點卡不要點頭 → 第 1 段取 0–5.0 秒 1.3 倍速；第 3 段出點 4.0→3.1 | — | 待確認：總長 13.75 秒 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-roughcut（v3） | 使用者：第 2、3 段加鏡頭自然重新對焦 → roughcut.sh 在觀景窗段開頭用 gblur＋blend 做失焦→對上→微跑焦→對準（0.65 秒），框不糊 | — | 待確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-roughcut（v4） | 使用者：第 4 段開頭搶薯條、薯條掉到另一隻海鷗被剪掉 → 入點 1.5→0.4 | — | 總長 14.875 秒 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio/voice/raw | seed_audio_1_5 ×7（batch 2 實際各 1 檔）；第一次平行送 3 個撞 rate_limit（不扣點）、girl-gasp 判 nsfw → 分批重送、gasp 改寫成 puppet child-like voice | 角色聲音 7 個 | ✅ 都拿到；記 HIGGSFIELD 第 3 節 6、7 點、PITFALLS 第 12 節 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-preview-voice | 本機 story/edit/mix-voice.py 依粗剪 v4 時間軸疊角色聲音 | 角色聲音預覽 | 待使用者確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio（v2） | 使用者確認覆述後：seed_audio_1_5 重做 gull-snatch-v2（低、不尖）、gull-proud-v2（輕鬆咕嚕）、新增 ambience/waves（15 秒浪聲＋遠處鷗）；混音全部不淡出、噗哧笑移到 7.3 秒 | — | 待使用者確認（W06-story-preview-audio） | — |
+| 2026-12-09 | works/W06-海鷗/story/audio/sfx/raw | 使用者確認覆述後：seed_audio_1_5 ×9 音效（含對焦聲），分兩批（≤5）避開上限，約 0.7 點 | 音效軌 | ✅ 9 個都 completed；wings-land 未用（第 3 段開頭海鷗已站在木樁上） | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v3） | 本機 story/edit/mix-audio.py：角色聲音＋浪聲＋音效（逐格對時間） | — | 待使用者確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio/voice/raw/gull-proud-v3 | 使用者確認覆述後：seed_audio_1_5，合照海鷗聲改成可愛的「咕、咕咕」，約 0.08 點 | 可愛 | 待使用者確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio/music/raw/bgm-v1 | 使用者確認覆述後：sonilo_music 15 秒，烏克麗麗＋木琴，溫暖輕柔、俏皮，無人聲無鼓，自然收尾不淡出，約 0.94 點；混音 -14 dB | 溫暖輕柔 | ✅ 使用者「很棒」；成片與素材存 Google Drive | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip1、clip4 | 使用者發現 | — | ❌ 片段 1 男生、片段 4 兩人的腳不是麻花繩（這兩段生成時只附場景圖、沒附設計稿）；第 4 段戴回貝雷帽使用者說沒問題 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-v3-edit-legs、clip4-v4-edit-legs | 使用者確認覆述後：seedance_2_5 video_edit draft（--video 定稿草稿＋設計稿），只改腳成麻花繩，各 18 點（第一次送出時 zsh 參數沒展開、沒送出沒扣點） | 保留動作、腳變麻花繩 | ❌ 動作完全保留，但腳一點都沒變（男生仍是肉色光腳、兩人腳仍是深色）；共 36 點 | — |
+| 2026-12-09 | works/W06-海鷗/keyframes/k0-open-v2 | nano_banana_3 edit＋HF_BOX（男生小腿）＋boy-sheet：肉色小腿改麻花繩，約 1 點 | 只改小腿 | 待使用者確認：麻花繩從褲管接進靴子，比設計稿粗一點 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-draft-v4 | 使用者確認覆述後：seedance_2_5 draft 5s，k0-open-v2＋girl-sheet＋boy-sheet，prompt clip1-v4（v3＋麻花繩腳），15 點 | 兩人麻花繩腳 | 待使用者確認：男生麻花繩腳可見（偏粗）、女生細繩腳 ✅；動作同 v3、無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip4-draft-v5 | 使用者確認覆述後：seedance_2_5 draft 5s，k4-v1＋girl/boy/gull-sheet，prompt clip4-v5（v4＋麻花繩腳＋薯條落到另一隻旁），15 點 | 兩人麻花繩腳、保留薯條掉落 | 待使用者確認：開頭比 k4 拉得更近；薯條拉斷、一截掉沙上留著；腳多被身體擋住，看不清是不是繩；無硬切 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-draft-v5 | 使用者確認覆述後：seedance_2_5 draft 5s，k0-open-v2＋girl/boy-sheet，prompt clip1-v5（快門在上方、手掌托太陽、vlog 自然、真實速度），15 點 | 快門、自然、不慢 | 待使用者確認：她回頭→伸掌托太陽→笑，真實速度 ✅；⚠️ 男生手指仍在相機側邊、沒按上方快門；推近變多、相機後段很大 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip4-draft-v6 | 使用者確認覆述後：seedance_2_5 draft 5s，k4-v1＋三張設計稿，prompt clip4-v6（真海鷗動作、拔河、斷成兩截），15 點 | 海鷗自然 | 待使用者確認：拔河有拍翅、踩沙、來回拉，斷掉後一截飛出落沙 ✅；⚠️ 沒看到第三隻吃掉那截；沙上多了幾段薯條 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip1-draft-v5 | 使用者看過 | — | ✅ 第 1 段 OK；4.3 秒起相機轉反，剪輯只用到 4.2 秒；送 pro upscale 10 點 | — |
+| 2026-12-09 | works/W06-海鷗/story/shots/clip4-draft-v7 | 使用者確認覆述後：seedance_2_5 draft 6s（18 點），prompt clip4-v7＝v6 海鷗＋她靠肩後他把頭靠上她頭、兩頭靠在一起到結尾 | 頭靠頭、多 1 秒 | 待使用者確認：拔河拍翅踩沙→斷掉兩隻各仰頭吞下；她靠肩、約 4 秒起他歪頭靠上，兩頭靠到結尾 ✅；一隻飛向夕陽；⚠️ 斷掉後沙上多出兩小段薯條 | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip1 | bytedance_video_upscale 1080p pro（clip1-draft-v5），10 點 | 定稿 | ✅ 換成新版（舊版移到 shots/clip1-v3-final-old.mp4） | — |
+| 2026-12-09 | works/W06-海鷗/story/final/clip4 | bytedance_video_upscale 1080p pro（clip4-draft-v7，6 秒），約 10 點 | 定稿 | ✅ 換成新版（舊版移到 shots/clip4-v4-final-old.mp4） | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v5） | 本機 roughcut.sh＋mix-audio.py：片段 1 剪 0–4.2 原速、片段 4 v7 整段 6 秒，總長 16.625；第 2、3 段聲音 +0.375，片段 4 音效照 v7 動作重對；浪聲自接（中間 1 秒交叉）補到片長 | 新長度 | 待使用者確認；⚠️ 背景音樂只有 14.95 秒，最後約 1.7 秒沒有音樂 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v6） | 使用者：男生按快門就切 → 片段 1 剪 0–3.25（約 3.1 秒按快門），總長 15.667；快門聲 3.10，之後聲音 -0.958 | 按快門就切 | 待使用者確認；背景音樂 14.95 秒，最後約 0.7 秒沒音樂 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio/music/raw/bgm-v2 | 使用者同意：sonilo_music 16 秒，同 v1 風格，自然收尾約 15.6 秒，約 1 點；混音 -13.5 dB | 對齊 15.7 秒片長 | 待使用者確認：結尾自然漸弱到 15.7 秒、無淡出 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio/music/raw/bgm-v3 | 使用者同意精修建議：sonilo_music 16 秒，prompt 寫演奏到 15 秒，約 1 點 | 和弦在 15 秒 | ⚠️ 仍在約 12 秒收尾（sonilo 三次都 11–13 秒收）；混音時晚 2.0 秒進場，餘音剛好收在片尾 | — |
+| 2026-12-09 | works/W06-海鷗/story/audio 精修聲音 | seed_audio_1_5：chip-snap、gull-gulp、gull-takeoff-call、girl-giggle，各約 0.08 點 | 補第 4 段海鷗、第 1 段她 | 已放進混音 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v7） | mix-audio.py：新聲音 4 個、浪聲 12.5–14 秒壓 3 dB（前後 0.5 秒銜接）、音樂 v3 延後 2 秒、整體 -14.6 LUFS／真峰值 -1 dB | 聲音精修 | 待使用者確認 | — |
+| 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v8） | 使用者：拿掉第 1 段的「嘻」，其他不動 | — | 待使用者確認 | — |
+| 2026-12-09 | works/W06-海鷗/story 第二輪定稿 | 使用者「可以，定稿」：成片 15.667 秒、片段 1 v5／4 v7；Google Drive 成片與素材資料夾更新（換 clip1、clip4、分軌、新聲音、bgm-v3、k0-open-v2、boy-sheet；移除 bgm-v1、k0-open-v1） | 定稿 | ✅ | — |

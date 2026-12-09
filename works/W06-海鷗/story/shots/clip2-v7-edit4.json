@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-12-09T10:29:23.016376Z",
+    "display_name": "Seedance 2.5",
+    "id": "6e182a6a-d8ac-42bf-9fff-cca9d8cfcfae",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 6,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "1bb36d21-2c11-462c-81f0-300f64881d37",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/1bb36d21-2c11-462c-81f0-300f64881d37.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "bafc6bca-14e6-4be6-9ecc-53bf253bd8eb",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/bafc6bca-14e6-4be6-9ecc-53bf253bd8eb.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "video_edit",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Change only the girl's eyes during the first 1.1 seconds, before the gull arrives: while she smiles, her eyes are tiny solid warm dark-brown (cocoa) dots painted on the clay face with NO white of the eye and no shine, exactly like the design sheet. From 1.2 seconds to the end, after the gull startles her, keep her eyes exactly as in the original video, wide with the whites showing. Keep her eyebrows exactly as in the original video in every frame, do not reshape, thicken or enlarge them. Keep every motion, timing, camera move, the gull, the chips, the beret, the background and lighting exactly as in the video.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1810190760,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_102923_6e182a6a-d8ac-42bf-9fff-cca9d8cfcfae.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_102923_6e182a6a-d8ac-42bf-9fff-cca9d8cfcfae_thumbnail.webp"
+  }
+]

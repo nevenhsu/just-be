@@ -1,0 +1,44 @@
+[
+  {
+    "created_at": "2026-12-09T09:42:45.439411Z",
+    "display_name": "Seedance 2.5",
+    "id": "9920155a-098d-4bd3-b616-dfe092d9c40b",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "9255e23e-9611-44a4-af92-7d818f4eefe0",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/9255e23e-9611-44a4-af92-7d818f4eefe0.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Use the reference image for characters, set, lighting and composition. Real-time speed, fast and snappy, NOT slow motion. 0-0.5s: the girl stands calmly holding her paper cone of chips, her beret on her head, her eyes are small dark cocoa-brown dots with no whites. 0.5-1s: a silver gull darts in FAST from outside the frame at the upper left, snatches one chip from her cone in one quick swoop; the wind from its wings knocks her mustard beret off. 1-2s: startled, her eyes pop wide open showing the whites, she gasps with one foot lifted, chip crumbs flying; the gull shoots straight out of the frame to the right with the chip and is gone. 2-4s: the beret tumbles down and lands on the sand beside her; she stares after the gull, mouth open. 4-5s: hold. Quick handheld camera whip following the gull, slightly tilted and shaky. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference image. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 2053061624,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_094245_9920155a-098d-4bd3-b616-dfe092d9c40b.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_094245_9920155a-098d-4bd3-b616-dfe092d9c40b_thumbnail.webp"
+  }
+]

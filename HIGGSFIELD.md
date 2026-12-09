@@ -54,6 +54,8 @@
 3. **先草稿、後精修**：探索構圖與分鏡用 `z_image` 或 `gpt_image_2_6` 的 `1k`＋`--quality low`；確認後才出 `2k` 定稿。微調服裝或配件時用 `edit` 模式改圖，不從零重抽。
 4. **動態測試用正片同一個模型的草稿模式**：測出的運鏡與節奏才能直接沿用。測動態用 `seedance_2_5 --draft true`，確認節奏後再正式出片。只想粗略試構圖時，可用更便宜的 `seedance_2_0_mini`。
 5. **送單前查點數**：執行影片或批次任務前，先用 `higgsfield account status` 檢查餘額，並用 `higgsfield generate cost <model> <參數>` 確認實際單價。
+6. **同時送單上限（2026-12-09 實測）**：plus 方案 `concurrent_jobs_limit` 是 **6 個工作**，`batch_size 2` 算 2 個。超過就回 `rate_limit_reached`、不扣點，工作根本沒開始。平行送單時算好總數（例：7 個聲音 × 2 版＝14，要分批），或改成一次 2～3 個；送完要檢查每個 JSON 是不是真的 `completed`，不是就重送。
+7. **安全過濾（nsfw）**：`seed_audio_1_5` 的提示寫「7 歲小女孩＋倒抽一口氣」會被判 `nsfw`、不出檔。角色聲音改寫成「handmade puppet character with a light high child-like voice」，避免寫實際年齡。
 
 ---
 
@@ -67,7 +69,7 @@
 | **框選局部修改（只改某一塊）** | `nano_banana_3`（`HF_BOX` 預設） | 真遮罩，框外像素不變；要搬位置、改構圖仍然重新生成。 |
 | **換比例（影片／Story 關鍵幀參考圖）** | `nano_banana_3`（`edit` 模式；Story 固定 `HF_RATIO=9:16`，短片固定 `16:9`） | 2026-12-09 使用者定。W06 第 2 格方圖擴成 9:16 時，角色、動作、質感都保留，天空和沙灘自然延伸；整個畫面縮小到配合寬度。 |
 | **動態預覽／運鏡測試** | `seedance_2_5 --draft true`（粗略試構圖可用 `seedance_2_0_mini`） | 和正片同一個模型，測出的運鏡與節奏最能沿用到正片，避免跨廠重測。 |
-| **正式正片動畫鏡頭（I2V）** | `seedance_2_5` | 僅用於已定案的關鍵幀（`--mode omni_reference`、`1080p`、`--generate_audio false`）；不開 `4k`。 |
+| **正式正片動畫鏡頭（I2V）** | `seedance_2_5` 草稿 → `bytedance_video_upscale`（pro） | 一張場景關鍵幀＋出場角色設計稿；草稿確認後用 pro upscale 成 1080p（2026-12-09 使用者定），畫面和草稿一致、點數只要 1～10；不重跑 `seedance_2_5 1080p`（80 點）。 |
 | **角色台詞配音（TTS）** | `qwen_audio_tts` / `inworld_text_to_speech` / 外部配音 | 先產出乾淨無雜音的乾聲台詞音檔（Dry Voice）。 |
 | **環境音效／配樂** | `seed_audio` / `sonilo_music` | `seed_audio` 專責環境音與 Foley 音效；`sonilo_music` 專責背景配樂。 |
 
@@ -92,6 +94,7 @@
 | `seedance_2_5 --draft true` 5 秒 | 15 |
 | `seedance_2_5` `720p` 5 秒 | 35 |
 | `seedance_2_5` `1080p` 5 秒 | 80 |
+| `bytedance_video_upscale` `1080p` 5 秒（standard／pro，2026-12-09 估價） | 1／10 |
 
 ---
 

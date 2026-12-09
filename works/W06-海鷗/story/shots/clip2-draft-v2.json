@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-12-09T09:29:20.093328Z",
+    "display_name": "Seedance 2.5",
+    "id": "ce304514-82cc-40d8-9a29-210bdee43688",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 7,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "cf956d1f-db0b-4772-9ec8-00b51dc706ef",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/cf956d1f-db0b-4772-9ec8-00b51dc706ef.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "a6d14c96-aed9-435e-8ffb-fa79770630f4",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/a6d14c96-aed9-435e-8ffb-fa79770630f4.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Use the reference images for characters, set, lighting and composition: the first image is the gull snatching the chip, the second image is the final pose. 0-1.5s: a silver gull swoops in from the upper left and snatches one chip from the girl's paper cone with wings spread wide; the wind from its wings lifts her mustard beret off; she gasps, one foot lifted, chip crumbs flying. 1.5-3.5s: the beret tumbles down and lands softly on the sand at her feet; the gull glides around and lands on the wooden post, folding its wings, holding the chip crosswise in its beak. 3.5-5.5s: the girl recovers, laughs and leans in with her head toward the gull, raising the half-empty chip cone. 5.5-7s: they hold that pose like the second image. Handheld camera, slightly tilted and shaky in the first two seconds, then smoothly steadies into the final composition. One continuous shot, no cuts, no scene jumps, calm unhurried pacing with natural ease-in and ease-out. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference images. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 710541545,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_092920_ce304514-82cc-40d8-9a29-210bdee43688.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_092920_ce304514-82cc-40d8-9a29-210bdee43688_thumbnail.webp"
+  }
+]

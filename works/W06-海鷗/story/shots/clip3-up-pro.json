@@ -1,0 +1,38 @@
+[
+  {
+    "created_at": "2026-12-09T09:55:13.0911Z",
+    "display_name": "Bytedance Video Upscale",
+    "id": "cbdf4e92-b1b3-4ea2-be65-ca353b001f44",
+    "job_type": "bytedance_video_upscale",
+    "min_result_url": null,
+    "params": {
+      "fps": 24,
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "3ca5fa79-7e48-4f91-ac6d-baadd1762b3b",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/3ca5fa79-7e48-4f91-ac6d-baadd1762b3b.mp4"
+          },
+          "role": "video"
+        },
+        {
+          "data": {
+            "id": "3ca5fa79-7e48-4f91-ac6d-baadd1762b3b",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/3ca5fa79-7e48-4f91-ac6d-baadd1762b3b.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model_version": "pro",
+      "preset": "aigc",
+      "resolution": "1080p",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_095513_cbdf4e92-b1b3-4ea2-be65-ca353b001f44.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_095513_cbdf4e92-b1b3-4ea2-be65-ca353b001f44_thumbnail.webp"
+  }
+]

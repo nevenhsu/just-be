@@ -1,0 +1,25 @@
+[
+  {
+    "created_at": "2026-12-09T12:02:08.43935Z",
+    "display_name": "Seed Audio 1.5",
+    "id": "9bfe9eac-1a94-443b-8034-130f9d385ae2",
+    "job_type": "seed_audio_1_5",
+    "min_result_url": null,
+    "params": {
+      "batch_size": 1,
+      "dialogue_enhancement": "off",
+      "format": "wav",
+      "glossaries": [],
+      "loudness_rate": 0,
+      "medias": [],
+      "mode": "generate",
+      "pitch_rate": 0,
+      "prompt": "Two seagulls tugging at the same french fry, small beak tugging, little scuffling feet on sand, tiny playful struggle, about 1 second, isolated sound effect, realistic and small, close-miked foley for a handmade stop-motion film, not cartoonish, no music, no background noise, no voices, let it ring out naturally with no fade.",
+      "sample_rate": 48000,
+      "speech_rate": 0,
+      "voices": []
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_120208_9bfe9eac-1a94-443b-8034-130f9d385ae2.wav",
+    "status": "completed"
+  }
+]

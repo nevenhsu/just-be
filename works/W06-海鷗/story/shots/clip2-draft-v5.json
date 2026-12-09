@@ -1,0 +1,60 @@
+[
+  {
+    "created_at": "2026-12-09T09:49:45.482811Z",
+    "display_name": "Seedance 2.5",
+    "id": "b2883d74-00fa-4c93-b8ad-9765b98ceac7",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": false,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "da4d29bf-95f8-49d7-9290-b47f9856a42f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/da4d29bf-95f8-49d7-9290-b47f9856a42f.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "d8be63f5-b8fa-462f-95ff-87550a792cc6",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/d8be63f5-b8fa-462f-95ff-87550a792cc6.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "21ae1af7-3ac6-4d06-a7b9-55e77cc4376d",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/21ae1af7-3ac6-4d06-a7b9-55e77cc4376d.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "The first reference image is the scene; the other reference images are character design sheets, use them only for how the characters look, do not copy their poses, layout or grey background. Character design: the girl must match the girl design sheet exactly; her eyes are tiny soft warm dark-brown (cocoa) dots painted on the clay face, no whites, no shine, no big cartoon eyes, only faint tiny brows. Use the reference image for characters, set, lighting and composition. Real-time speed, fast and snappy, NOT slow motion. 0-0.5s: the girl stands calmly holding her paper cone of chips, her beret on her head, her eyes are small dark cocoa-brown dots with no whites. 0.5-1s: a silver gull darts in FAST from outside the frame at the upper left, snatches one chip from her cone in one quick swoop; the wind from its wings knocks her mustard beret off. 1-2s: startled, her tiny dot eyes widen into small round eyes with just a thin white ring, the only moment any white shows, she gasps with one foot lifted, chip crumbs flying; the gull shoots straight out of the frame to the right with the chip and is gone. 2-4s: the beret tumbles down and lands on the sand beside her; she stares after the gull, mouth open. 4-5s: hold. Quick handheld camera whip following the gull, slightly tilted and shaky. One continuous shot, no cuts, no scene jumps, nothing appears or disappears out of nowhere. Handmade stop-motion miniature, clay and wool-felt puppets, slightly stepped stop-motion movement. Backlit golden-hour sunset behind the subjects, soft faint long shadows toward the camera. Keep characters, outfits, braided cord legs, five-finger hands and colours exactly as in the reference image. No text, no camera viewfinder frame, no new characters.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 539237651,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_094945_b2883d74-00fa-4c93-b8ad-9765b98ceac7.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3KlbYFbre9kEi1hrnsS3lN4vfhG/hf_20261209_094945_b2883d74-00fa-4c93-b8ad-9765b98ceac7_thumbnail.webp"
+  }
+]
