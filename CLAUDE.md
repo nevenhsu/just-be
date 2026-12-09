@@ -23,7 +23,7 @@
 scripts/gen-image.sh <輸出路徑.jpg> <landscape|square|portrait|sheet> "<英文畫面描述>" [參考圖 ...]
 ```
 
-- 改圖用 `edit`：`scripts/gen-image.sh <輸出.jpg> edit "<要改什麼，其他不變>" <底圖> [設定稿 ...]`。細節微調預設 `seedream_5_5`；從零生圖預設 `gpt_image_2_6`（見 `PITFALLS.md` 第 5 節）。
+- 改圖用 `edit`：`scripts/gen-image.sh <輸出.jpg> edit "<要改什麼，其他不變>" <底圖> [設定稿 ...]`。**修改細節一律優先用 `nano_banana_3`＋遮罩**（`edit` 預設）：加 `HF_BOX="x,y,w,h"`（底圖像素座標，多框用 `;` 隔開）框住要改的地方，框外不動（見 `PITFALLS.md` 第 8 節）；一次框一個錯處、寫明現在錯在哪。nano_banana_3 改錯（例如數量一直不對）時，**自動換 `HF_IMAGE_MODEL=seedream_5_5` 同一個框再試**，結果只把框內貼回底圖；從零生圖預設 `gpt_image_2_6`（見 `PITFALLS.md` 第 5 節）。
 - 預設 `2k`＋`medium`（約 1 點）；試構圖用 `HF_QUALITY=low`。換畫風用 `HF_STYLE_FILE=scripts/style-xxx.txt`。
 - 參考圖放畫面裡出場角色的設定稿；需要時加風格參考圖（如 `ref/style-clay.jpg`）。不放無關角色。
 - 並行執行沒問題（腳本靠 job id 找圖）；多張圖用 Bash 背景執行並行處理。
