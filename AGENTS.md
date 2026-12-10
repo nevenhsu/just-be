@@ -1,45 +1,59 @@
-# AGENTS.md — The Animal Grove（動物桃花源）
+# AGENTS.md — just be｜在，都好
 
-> 本文件記錄本專案的 Agent 協作規範與製作工具鏈。
-> 故事設定與世界觀以 [`STORY.md`](./STORY.md) 為唯一準則（v1 舊版一律忽略）。
+> 給所有 AI 助手的專案指令（Claude、Codex、Cursor、Gemini 等都從這裡讀起）。`CLAUDE.md` 只引用本檔。
+> 專案只做 Higgsfield 起的影音製作：四格圖、Story（9:16）、短片（16:9）。
+> v1（day 01～04 故事頁、設定、網頁部署）一律忽略：2026-12-10 移出 git，只留本機 `archive/`，不讀、不參考。網頁自動部署已停用。
 
-## 製作工具與工作流（Higgsfield AI）
+## 每次動手前
 
-本專案使用 **Higgsfield AI CLI（`higgsfield`）** 與對應的 **Higgsfield Skills** 進行視覺、角色與動態內容製作，涵蓋以下核心專案：
+1. **先查經驗**：生圖、改圖、做影片、做聲音前，先查 `PITFALLS.md` 有沒有對應的坑，再看 `PRODUCTION.md`〈五、審美與品味〉（含參考圖），照已驗證的做法寫 prompt、選模型；生成後再對照檢查。
+2. **做完一篇就總結**：創作者說「定稿」後，新的坑寫進 `PITFALLS.md`，創作者的取捨和偏好併進〈五〉，點數記到〈六〉，整理完給創作者看（見 `PRODUCTION.md`〈共通規則〉）。
 
-1. **動畫 Storyboard（分鏡設計）**
-   - 依故事劇本與場景需求規劃分鏡畫面、鏡頭語言與節奏。
-   - 搭配 Higgsfield skills（如 `higgsfield-generate`、`higgsfield-faceless-video` 等）產出分鏡靜態圖與動態預覽。
+創作者的偏好一律寫進這些文件，不只記在某個 AI 自己的記憶裡，換 AI 也讀得到。
 
-2. **角色設定（Character Design）**
-   - 製作角色概念設計、角色設定稿（三視圖、表情、道具細節）與視覺風格統一。
-   - 使用 `higgsfield-generate` 進行角色繪製；若需維持特定角色／身分的一致性，可視需求搭配 `higgsfield-soul-id` 或參考圖工作流。
+## 文件分工
 
-3. **圖片與影片生成（Image & Video Generation）**
-   - 透過 `higgsfield` CLI 與 `higgsfield-generate` 等 skills 生成場景插畫、分鏡圖片、Image-to-Video 動畫片段、音效與配樂。
-   - 生成前應先閱讀對應 skill 的 `SKILL.md` 規範並使用正確的 CLI 指令與參數。
+- `STORY.md`：設定的唯一來源，含〈生活態度〉和視覺風格。正篇故事在 `STORY.md` 定案前不寫故事頁、不生正篇素材。
+- `TECHNIQUES.md`：可重複用的說故事手法（附標籤）。
+- `WORKS.md`：作品清單與每篇的製作規格。
+- `PRODUCTION.md`：單篇作品的製作流程（圖片 → 影片 → 剪輯、聲音 → 交付 Google Drive），含〈審美與品味〉、〈點數紀錄〉。
+- `PITFALLS.md`：避坑紀錄，累積的經驗。
+- `HIGGSFIELD.md`：模型分工、單價、省點規則。
+- `WORKFLOW.md`：長篇動畫的開發流程（要做長篇時才用）。
+- `scripts/style-*.txt`、`scripts/style-prompt.txt`：畫風文字的唯一來源。
+- `experiments/LOG.md`：每次生成記一行。
 
-## 視覺風格、點數控管與製作規範
+## 和創作者協作
 
-Higgsfield AI 的詳細操作與規範請見獨立文件 **[`HIGGSFIELD.md`](./HIGGSFIELD.md)**，內容涵蓋：
-- **視覺風格基準**：主視覺風格（捷克／當代獨立毛氈與軟陶偶動畫）與特別節目風格的 Prompt 關鍵字，以及 `ref/` 參考圖庫索引。
-- **點數保護鐵則**：先草稿後精修、能改圖不重抽、先靜態後動態、控制併發與預查餘額。
-- **模型任務分工表**：各階段（草圖、改圖、三視圖、空景、動態測試、正式 I2V、TTS、音效與配樂）的最佳性價比模型。
-- **四軌分離與對話流程**：生片預設 `--generate_audio false`，畫面／台詞／音效／配樂獨立製作與混音規範。
+- **新作品先給大綱**：新的作品構想先在對話裡給四格大綱（每格畫面、手法、出場角色），創作者同意才寫進 `WORKS.md`、才生圖。
+- **不說教**：作品不寫「受挫 → 頓悟 → 釋懷」的轉折，態度用角色的行為表現（見 `TECHNIQUES.md`〈共通原則〉）。
+- **一次一件、先確認**：一次只生一張圖或一支影片，給創作者確認再做下一件。影片要經同意才生成；修改前先覆述「要改：…／不動：…／點數：…」，確認後才送出（見 `PRODUCTION.md`〈共通規則〉）。
+- 創作者的形容詞不要照字面理解，拿不準就先問。
 
-## 注意事項
-- 目前專案處於 v2 重構階段，故事與世界觀設定定案前，相關正式故事頁與正式素材產出請先以 `STORY.md` 的進度與規範為準。
-- `scripts/gen-image.sh` 是 Higgsfield CLI 的包裝腳本（固定畫風文字、參考圖、輸出 JPG），單張生圖用它；影片、音訊等其他需求直接用 Higgsfield CLI 與 skills。
+## 生圖
+
+圖片用 Higgsfield CLI 生成，`scripts/gen-image.sh` 是包裝腳本（預設 `gpt_image_2_6`），可以直接執行，不需再詢問：
+
+```bash
+scripts/gen-image.sh <輸出路徑.jpg> <landscape|square|portrait|sheet> "<英文畫面描述>" [參考圖 ...]
+```
+
+- 改圖用 `edit`：`scripts/gen-image.sh <輸出.jpg> edit "<要改什麼，其他不變>" <底圖> [設定稿 ...]`。**修改細節一律優先用 `nano_banana_3`＋遮罩**（`edit` 預設）：加 `HF_BOX="x,y,w,h"`（底圖像素座標，多框用 `;` 隔開）框住要改的地方，框外不動（見 `PITFALLS.md` 第 8 節）；一次框一個錯處、寫明現在錯在哪。nano_banana_3 改錯（例如數量一直不對）時，**自動換 `HF_IMAGE_MODEL=seedream_5_5` 同一個框再試**，結果只把框內貼回底圖。搬位置、改構圖用 `gpt_image_2_6` 從頭生成（見 `PITFALLS.md` 第 5 節）。
+- **換比例做影片的參考圖，優先用 `nano_banana_3`**：`edit` 加 `HF_RATIO`。Story 固定 9:16，短片固定 16:9，流程見 `PRODUCTION.md`〈二〉第 1 步。
+- 預設 `2k`＋`medium`（約 1 點）；試構圖用 `HF_QUALITY=low`。換畫風用 `HF_STYLE_FILE=scripts/style-xxx.txt`。
+- 參考圖放畫面裡出場角色的設定稿；需要時加風格參考圖（如 `ref/style-clay.jpg`，可以上傳）。不放無關角色。
+- 可以並行執行（腳本靠 job id 找圖）；多張圖用背景程序並行處理。
+- 生成後打開圖看一眼：有文字、錯物種、多餘的東西，或看不出手作材質（跑成平面插畫、光滑 CG、真實照片），就重生一次。
+- 影片、音訊直接用 Higgsfield CLI；模型和參數見 `HIGGSFIELD.md`。
 
 ## 實驗期（2026-12-08 ～ 2026-12-22）
 
-- **目標**：兩週大量實驗，提煉出適合自己的工作流與作品要素。作品發到個人 X／Instagram。
+- **目標**：兩週大量實驗，提煉出適合自己的工作流與作品要素。
 - **作品方向**：展現生活風格的多樣面貌。不汲汲營營，喘一口氣。
-- **實驗素材**：陶藝風格參考圖 `ref/style-clay.jpg`（由 `ref/IMG_6896.HEIC` 轉檔）、已定案的男女主角設定稿（`ref/characters/`）。其他角色（含萍水相逢的）在作品故事定案後才做設定稿，再生圖。
-- **作品來源**：`WORKS.md` 的作品清單，每篇做貼文（4 張）、Story（9:16 限時動態影片）、短片（16:9）。畫面不出現數字、文字或記號。
-- **不受「STORY.md 定案前不生圖」限制**：那條只管正篇故事素材，實驗作品照做。
-- **每次實驗記一行**到 `experiments/LOG.md`（日期、檔案、變因、提示詞重點、結果、發文連結與反應）。沒有紀錄就無法提煉。
-- **每件要發的作品都主動標 AI**：附可直接貼的說明文字（含「AI 生成／Higgsfield」聲明與 #AIart #AIgenerated #Higgsfield），並提醒在 IG 打開「AI 資訊」標示。
+- **作品來源**：`WORKS.md` 的作品清單，每篇做貼文（4 張）、Story、短片。畫面不出現數字、文字或記號。
+- **不受「STORY.md 定案前不生圖」限制**：那條只管正篇故事素材，實驗作品照做。其他角色（含萍水相逢的）在作品故事定案後才做設定稿。
+- **每次實驗記一行**到 `experiments/LOG.md`（日期、檔案、變因、提示詞重點、結果）。沒有紀錄就無法提煉。
+- **AI 標示**：交付要公開的作品時，主動附上可直接貼的說明文字（含「AI 生成／Higgsfield」聲明與 #AIart #AIgenerated #Higgsfield），並提醒在 IG 打開「AI 資訊」標示。
 
 ## 兩個工作流工具（定期拿來審視流程）
 

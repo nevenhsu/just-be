@@ -1,6 +1,7 @@
 # 避坑紀錄
 
 > 生圖、做影片時踩過的坑和修法。一個坑一節：**症狀 → 原因 → 修法 → 預防**。
+> 每個坑盡量附**對照圖**（JPG；影片的坑用截圖，影片本身不上傳）。
 > 這是累積的經驗：**每次動手前先查有沒有對應的一節**（例如要改手、影子、眼睛、數量、換比例），直接用驗證過的做法；生成後再對照檢查。同一個坑再出現，就把修法改得更準，不重複加節。
 
 ## 1. 動態近景裡，角色的手腳跑掉（2026-12-08，W06 第 2 格）
@@ -88,6 +89,7 @@
   - **每支影片只放一張參考圖**，選該出現的東西都在場的那一張；之後的動作、運鏡、結尾全用 prompt 逐秒寫（0–1.5s 做什麼…），加「One continuous shot, no cuts, ease-in/ease-out」。
   - **相連的格子不合併成一支影片**，每格各自生成，剪輯時再接（W06 第 2、3 格拆開）。
 - **檢查**：生成後找硬切：`ffmpeg -i x.mp4 -vf "select='gt(scene,0.2)',metadata=print" -an -f null -`，有 scene 分數的格子就去看；再逐格看有沒有東西突然出現或消失。
+- **對照圖**：`works/W06-海鷗/story/shots/contact/clip3-draft-v2.jpg`（每秒一格：第 7→8 格硬切到遠景，不是拉遠）、`works/W06-海鷗/story/shots/contact/clip2-v5-4.jpg`（✅ 帽子掉到沙上後一直留在原地；逐格看物品有沒有突然出現或消失）。
 
 ## 10. 影片裡女主角的眼睛變卡通大眼（2026-12-09，W06 Story clip3-draft-v4）
 - **症狀**：只放一張場景關鍵幀時，女主角的眼睛在動起來後變成有眼白、高光的卡通大眼，還多了粗眉毛（設計稿是小小的暖深棕點、沒有眼白）。使用者指出「女生人物眼睛都不對」。
@@ -95,6 +97,7 @@
 - **修法**：每支影片都加上出場角色的設計稿（`ref/characters/girl-sheet.jpg` 等）當參考圖，prompt 寫「其他參考圖是設計稿，只取角色長相、不取姿勢和灰底」，眼睛照第 7 節寫成「tiny soft warm dark-brown (cocoa) dots, no whites, no shine, no big cartoon eyes」。要嚇到才有眼白時，寫明「只有那一刻出現細細一圈白」。
 - **檢查**：生成後裁臉放大，看前、中、後三格的眼睛。
 - **補充：設計稿上的配件會跑進畫面（clip3-draft-v5）**：加了 `girl-sheet.jpg` 後眼睛對了，但這一鏡帽子應該在沙上，她頭上卻憑空戴回貝雷帽（設計稿每個角度都戴帽）。修法：做一張拿掉配件的設計稿（`ref/characters/girl-sheet-nobaret.jpg`，nano_banana_3 改圖），這一鏡不戴帽就用它，prompt 再寫「she is NOT wearing her beret, her head stays bare」。預防：附設計稿前，先對照這一鏡的道具狀態（帽子、包包、相機在不在身上），不在身上的就換不含那件的設計稿。
+- **對照圖**：`works/W06-海鷗/story/shots/contact/eye-compare.jpg`（左起：設計稿的小點眼 ✅、關鍵幀的瞇眼笑、影片裡多了眼白和高光 ❌）、`works/W06-海鷗/story/shots/contact/clip3-v4-eyes.jpg`（clip3-draft-v4 動起來後變卡通大眼 ❌）、`works/W06-海鷗/story/shots/contact/clip3-v5-4.jpg`（加了設計稿眼睛對了，但帽子憑空戴回頭上 ❌）。
 
 ## 11. 影片裡的表演不自然（2026-12-09，W06 Story clip2-draft-v4～v6）
 使用者逐版指出的問題，下次寫影片 prompt 時一次寫進去：
@@ -108,6 +111,7 @@
 - **表情卡住**（v7）：嚇到後嘴巴一直嘟成「o」到最後，很不自然。驚嚇的表情只維持一下（約 0.5～1 秒），之後要寫出表情怎麼收：嘴巴閉上 → 轉成下一個情緒（例如低頭看帽子時忍不住笑）。
 - **一次修好幾處臉部細節，不要用 video_edit**（edit1～4）：每次改眼睛都會連帶把眼睛放大、眉毛變粗或倒彎。臉的問題多的話，把整條表情時間軸寫進 prompt 重新生成。
 - **檢查**：生成後看頭、中、尾 6 格：表情、眉毛方向、嘴型有沒有卡住、掉落物有沒有留著、最後 2 秒有沒有在動。
+- **對照圖**：`works/W06-海鷗/story/shots/contact/clip2-edit4-faces.jpg`（video_edit 改臉：眼睛變成大棕點、眉毛倒彎、嘴巴一直嘟著 ❌）、`works/W06-海鷗/story/shots/contact/clip2-v9-faces.jpg`（定稿：先微笑 → 嚇到一瞬間才有眼白 → 收成笑 ✅）。
 
 ## 12. 平行送單撞到上限、聲音被安全過濾（2026-12-09，W06 Story 角色聲音）
 - **症狀**：7 個聲音各 `--batch_size 2` 同時送出，3 個回 `rate_limit_reached`（沒生成、沒扣點）；`girl-gasp` 回 `status: nsfw`、沒有檔案。腳本只看下載結果，一開始沒發現。
@@ -121,6 +125,7 @@
 - **救不回來的做法**：`video_edit` 只附設計稿、prompt 寫「只改腳」→ 動作完全保留，但腳一點都沒變（36 點白花）。**場景圖本身錯的，video_edit 改不掉。**
 - **修法**：先用 `nano_banana_3`＋`HF_BOX` 把場景圖的腳改成麻花繩，再「場景圖＋設計稿」重新生成；prompt 寫「Both children's legs, between the shorts or dress hem and the boots, are thin twisted braided brown cord ... never bare skin and never trousers or tights」。
 - **預防**：送影片前，關鍵幀要放大檢查**腳、手指、眼睛**三樣；看草稿 6 格時也要放大看腳（角色小、蹲著、坐著時最容易漏）。
+- **對照圖**：`works/W06-海鷗/keyframes/k0-legs-compare.jpg`（左：肉色小腿 ❌；右：麻花繩 ✅）。
 
 ## 14. sonilo_music 不照 prompt 指定結尾秒數（2026-12-09，W06 Story 背景音樂）
 - **症狀**：三次生成（15、16、16 秒，prompt 都寫「和弦在約 15 秒」）都在 11～13 秒就收尾，後面是餘音，片尾幾秒沒音樂。
