@@ -19,3 +19,6 @@ ref/**/*.png
 ref/*.HEIC
 # 剪輯暫存（對照圖、舊版腳本）
 works/*/story/edit/tmp/
+# v1 舊版（day 01～04 故事頁、設定、StatiCrypt 部署）：不再追蹤，只留本機
+archive/
+.wrangler/

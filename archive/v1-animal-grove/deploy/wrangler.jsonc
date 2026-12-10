@@ -1,9 +1,0 @@
-// Cloudflare Workers 靜態網站設定：部署 scripts/build.sh 產生的 dist/
-{
-  "name": "the-animal-grove",
-  "compatibility_date": "2026-09-01",
-  "workers_dev": true,
-  "assets": {
-    "directory": "./dist"
-  }
-}

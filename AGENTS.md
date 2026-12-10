@@ -1,7 +1,7 @@
 # AGENTS.md — The Animal Grove（動物桃花源）
 
 > 本文件記錄本專案的 Agent 協作規範與製作工具鏈。
-> 故事設定與世界觀以 [`STORY.md`](./STORY.md) 為唯一準則（v1 舊版規則與封存資料位於 `archive/v1-animal-grove/`）。
+> 故事設定與世界觀以 [`STORY.md`](./STORY.md) 為唯一準則（v1 舊版一律忽略）。
 
 ## 製作工具與工作流（Higgsfield AI）
 
