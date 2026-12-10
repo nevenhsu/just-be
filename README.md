@@ -1,5 +1,9 @@
 # just be｜在，都好
 
+<img src="ref/hero/hero-v1.jpg" alt="夕陽下，毛氈軟陶偶的女孩和男孩並肩坐在海邊草坡的舊木長椅上看海，女孩捧著熱杯子，一隻銀鷗站在長椅另一端" width="100%">
+
+<sub>主視覺：AI 生成（Higgsfield）</sub>
+
 用 AI 做手作質感的生活短篇：四格圖、Story（9:16）與短片（16:9）。
 
 > 不跟別人比。存在、行動、思考，本身就是答案。在，都好。
@@ -102,6 +106,7 @@
 │
 ├── ref/
 │   ├── style-clay.jpg     畫風基準圖
+│   ├── hero/              repo 主視覺
 │   ├── characters/        角色設定稿（<角色>-sheet.jpg）
 │   └── scenes/            場景設定稿
 │

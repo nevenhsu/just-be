@@ -177,3 +177,4 @@
 | 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v7） | mix-audio.py：新聲音 4 個、浪聲 12.5–14 秒壓 3 dB（前後 0.5 秒銜接）、音樂 v3 延後 2 秒、整體 -14.6 LUFS／真峰值 -1 dB | 聲音精修 | 待使用者確認 | — |
 | 2026-12-09 | works/W06-海鷗/story/W06-story-preview-audio（v8） | 使用者：拿掉第 1 段的「嘻」，其他不動 | — | 待使用者確認 | — |
 | 2026-12-09 | works/W06-海鷗/story 第二輪定稿 | 使用者「可以，定稿」：成片 15.667 秒、片段 1 v5／4 v7；Google Drive 成片與素材資料夾更新（換 clip1、clip4、分軌、新聲音、bgm-v3、k0-open-v2、boy-sheet；移除 bgm-v1、k0-open-v1） | 定稿 | ✅ | — |
+| 2026-12-10 | ref/hero/hero-v1.jpg | repo 主視覺：gpt_image_2_6 landscape 2k medium，預設畫風，附 girl、boy、gull 設定稿；prompt 寫入避坑 1（手藏在杯子後／腿上、麻花繩腿）、2（夕陽在右、影子朝左）、7（暖深棕小點眼、無眼白） | 兩人坐長椅看海，留白在左 | ✅ 一次到位：麻花繩腿、小點眼、影子朝左、無文字；手形正常 | — |
